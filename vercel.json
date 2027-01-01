@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "tsc --noEmit && vite build --outDir ../dist --emptyOutDir",
+  "outputDirectory": "dist"
+}
