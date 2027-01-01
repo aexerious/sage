@@ -5,9 +5,9 @@ import { useRest } from "@/lib/motion";
 import { AutomationCard } from "./AutomationCard";
 import { CodingCard } from "./CodingCard";
 import { CreativeCard } from "./CreativeCard";
+import { EcosystemCard } from "./EcosystemCard";
 import { GlobeCard } from "./GlobeCard";
 import { ReasoningCard } from "./ReasoningCard";
-import { ResearchCard } from "./ResearchCard";
 
 /** Shell shared by all six cards: a hairline that catches the pointer's light, and nothing else */
 export function Card({ area, delay = 0, labelledBy, children, className }: { area: string; delay?: number; labelledBy: string; children: ReactNode; className?: string }) {
@@ -62,7 +62,7 @@ export function Bento() {
 
         <div ref={grid} onPointerMove={onMove} onPointerLeave={() => grid.current?.classList.remove("is-lighting")} className="grid gap-3.5 lg:grid-cols-12">
           <ReasoningCard />
-          <ResearchCard />
+          <EcosystemCard />
           <GlobeCard />
           <CodingCard />
           <AutomationCard />
